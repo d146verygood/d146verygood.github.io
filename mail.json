@@ -1,0 +1,25 @@
+{
+  "letters": [
+    {
+      "id": "sorry-2026-12",
+      "from": "2026-12-07",
+      "until": "2027-01-31",
+      "who": "old",
+      "gems": 500,
+      "title": {
+        "en": "Sorry for all the updates!",
+        "th": "ขออภัยที่อัปเดตบ่อย",
+        "fil": "Pasensya na sa dami ng updates!",
+        "es": "¡Perdón por tantas actualizaciones!",
+        "pt": "Desculpe por tantas atualizações!"
+      },
+      "body": {
+        "en": "Thank you for playing Swinglings. We sent out a lot of fix updates lately, sorry for the trouble. Here are 500 gems from us. Have fun swinging!",
+        "th": "ขอบคุณที่เล่น Swinglings ช่วงนี้เราออกอัปเดตแก้ไขหลายครั้ง ขออภัยในความไม่สะดวก รับ 500 เพชรจากเราไปเลย ขอให้สนุกกับการโหน!",
+        "fil": "Salamat sa paglalaro ng Swinglings. Marami kaming inilabas na fix updates nitong mga nakaraan, pasensya na sa abala. Heto ang 500 gems mula sa amin. Enjoy sa pag-swing!",
+        "es": "Gracias por jugar a Swinglings. Últimamente sacamos muchas actualizaciones de arreglos, perdón por las molestias. Aquí tienes 500 gemas de nuestra parte. ¡Diviértete balanceándote!",
+        "pt": "Obrigado por jogar Swinglings. Lançamos muitas atualizações de correção nos últimos dias, desculpe pelo transtorno. Aqui estão 500 gemas para você. Divirta-se balançando!"
+      }
+    }
+  ]
+}
